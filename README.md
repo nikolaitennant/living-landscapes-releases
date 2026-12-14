@@ -18,7 +18,7 @@ Requires **macOS 13 or later** on Apple silicon or Intel. The Mac app is signed 
 
 ## Updates
 
-The app checks for updates every six hours by default. Use **Check for updates** in the guide to check immediately or change the automatic check setting. Sparkle verifies the signed feed and the download before installation. Your preferences stay on your Mac.
+Starting with 6.1, the app checks for updates at launch, after your Mac wakes and every 30 minutes while running. Open **?** in the control panel to change this setting or choose **Check for updates**. Sparkle verifies the signed feed and the download. You decide when to install.
 
 If you still use version 1.0, quit it and install the latest ZIP once to enable in-app updates.
 
@@ -38,6 +38,10 @@ The expected result is `Living-Landscapes.zip: OK`. If it fails, discard the dow
 ## Privacy and support
 
 The wallpaper works independently of the optional account usage card. The card starts off. If you turn it on, it uses your local Claude Code and Codex sign-ins to request usage from the providers and caches readings on your Mac. It normally refreshes each account every five minutes. It needs Python 3, available with Apple’s Command Line Tools.
+
+New accounts keep their conversations and memory separate by default. To continue one task, open **Account usage → Hand off a chat…** and review an export or excerpt before pasting it into a new chat. The clipboard and receiving chat can retain that text.
+
+To resume original conversations in the same tool, choose **Share history & memory** when adding a trusted account. Both accounts can read and change past and future conversations on that Mac. Codex also shares local data such as jobs and logs. Each account keeps its own sign-in.
 
 Some scenes use footage downloaded from Apple. Image and software credits ship with the app.
 
