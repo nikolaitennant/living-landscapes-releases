@@ -2,7 +2,12 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
-For a look ahead at the private [7.0 preview](https://nikolaitennant.com/projects/living-landscapes/), see the [roadmap](ROADMAP.md).
+## [7.0](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.0) · 15 December 2026
+
+- Find 117 landscapes in one Settings window, including 89 views with footage. Watch the 56-second Tahiti wave or trim a silent loop from your own video.
+- Import photos, place your own logo and try moving shadows, weather and night skies. Use a different view on each display.
+- Choose a frame rate, adjust the optional developer widget and reduce rendering behind maximised windows.
+- Sign in with Google if you want to restore your setup on another Mac. Sync is optional. Photos and logos have separate controls. Existing team artwork stays in place.
 
 ## [6.1](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v6.1) · 14 December 2026
 

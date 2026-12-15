@@ -2,11 +2,11 @@
 
 Living Landscapes is free to use. You can [download the current release](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) without an account. The [changelog](CHANGELOG.md) lists what each version includes.
 
-## In testing
+## Available in 7.0
 
-Version 7.0 is in private testing. [Explore the web preview](https://nikolaitennant.com/projects/living-landscapes/) to see what’s changing. The free download is still 6.1.
+[See the app in action](https://nikolaitennant.com/projects/living-landscapes/) or read the [release notes](CHANGELOG.md).
 
-| Area | What you can expect from the experiment |
+| Area | What you can do |
 | --- | --- |
 | Your photographs | Preview a JPEG or HEIC through the day. Estimate depth on the Mac to let terrain cast shadows. |
 | Films | Browse 89 views with recorded footage. Trim, crop and crossfade your own videos into silent loops. |
@@ -18,7 +18,14 @@ Version 7.0 is in private testing. [Explore the web preview](https://nikolaitenn
 | Power use | Reduce rendering when a desktop is covered and adapt playback to battery and heat. |
 | Optional developer tools | Try different layouts and glass styles, reorder accounts and hide the widget while presenting. |
 
-Before release I’ll check restoration on a second Mac, monitor reconnection, battery use and installation over older versions. In 7.0 you can add your own artwork without signing in.
+## Next areas to explore
+
+- Keep the moon and stars behind fine branches as the view moves.
+- Improve the join in short film loops and the lighting of water reflections.
+- Compare battery use across different displays, frame rates and window layouts.
+- Check that a saved setup still looks right when restored to a Mac with a different screen size.
+
+These are areas for testing. The [changelog](CHANGELOG.md) lists what ships with each release.
 
 ## Give feedback
 

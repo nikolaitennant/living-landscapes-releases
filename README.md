@@ -1,6 +1,6 @@
 # Living Landscapes for Mac
 
-A new landscape each morning, lit by the sun where you live. **6.1 is the free Mac download.** [Try the 7.0 preview in your browser](https://nikolaitennant.com/projects/living-landscapes/) while the next version is in private testing.
+Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.0** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
 
 **[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
 
@@ -12,19 +12,23 @@ This is the public download and documentation repository. The application source
 
 *The app renders the dunes for 05:00 on 21 June in London. [Sculpted dunes](https://unsplash.com/photos/0s9oD70F-l4) by Andrew Svk, cropped and relit under the [Unsplash License](https://unsplash.com/license).*
 
-## Preview Living Landscapes 7.0
+## Choose a landscape
 
-[Drag the clock across Lake Tahoe](https://nikolaitennant.com/projects/living-landscapes/) to see how a Mac can estimate depth from a single imported photograph. Switch to the Namib dunes at night, then watch [a sample logo cast a shadow across the grass](https://nikolaitennant.com/projects/living-landscapes/#motion) in Thursday’s clip.
+Choose from 117 landscapes, including 89 views with recorded footage. Keep a favourite in place, set up different views for each display or let the app choose a new scene every morning. Under **Settings → Landscapes → Films**, try **Full wave** on a Tahiti surf close-up.
 
-In the private Mac build you can import a photo or film, edit a silent loop, add weather and choose a different scene for each display. Compare [three styles of the Claude Code and Codex widget](https://nikolaitennant.com/projects/living-landscapes/#usage) using example accounts.
+[Drag the clock over Lake Tahoe](https://nikolaitennant.com/projects/living-landscapes/) to see the light change on a single photograph. Import your own photo or video, trim a silent loop and add weather. On macOS 14 or later, the app can estimate depth on your Mac to cast shadows across the terrain.
 
-[Try moving a setup to another Mac](https://nikolaitennant.com/projects/living-landscapes/#sync). The browser demo lets you take a photo, leave a logo behind or bring both. The private 7.0 pilot uses an optional personal library for favourites, sky, motion and the artwork you choose. Sync starts off. The free 6.1 download keeps your setup on the Mac.
+Drop a logo onto the preview in **Appearance**. Keep its original colours or let a tint change with the daylight. [Watch a logo cast a shadow across the grass](https://nikolaitennant.com/projects/living-landscapes/#motion) in Thursday’s clip.
 
-## Available in 6.1
+## Move to another Mac
 
-Choose from 117 scenes and keep one in place or let the landscape change each morning. Preview the week, watch shadows travel across the dunes and adjust how much the water and grass move. [See the light and motion demos](https://nikolaitennant.com/projects/living-landscapes/#motion).
+You can keep your setup on your Mac. To save a copy online, sign in with Google in **Settings → General** and choose **My library → Turn on sync**. You can include personal photos and custom logos separately. On another Mac, use the same account and preview your setup before applying it. [Try a sample transfer](https://nikolaitennant.com/projects/living-landscapes/#sync).
 
-If you use Claude Code or Codex, an optional card shows how much of each allowance is left and when it resets.
+Google sign-in requests identity and email only. The app uses Firebase for your private library. Sync starts off. Your videos, chat history and usage accounts stay out of the library. Managed accounts with team artwork get it through the same download.
+
+## Optional usage widget
+
+If you use Claude Code or Codex, [compare widget styles](https://nikolaitennant.com/projects/living-landscapes/#usage) with sample accounts. Reorder the accounts, see when allowances reset or hide the widget for a presentation.
 
 [Release history](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Free-use licence](LICENSE)
 
@@ -32,7 +36,7 @@ If you use Claude Code or Codex, an optional card shows how much of each allowan
 
 1. Choose **Download for Mac** above, or open [Releases](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) and select **Living-Landscapes.zip** under **Assets**. GitHub’s “Source code” archives contain only this repository’s documentation.
 2. Open the ZIP, move **Living Landscapes** to Applications and launch it.
-3. Select the mountains in the menu bar. Choose a scene, preview the week or adjust the motion. The **?** button opens the guide.
+3. Select the mountains in the menu bar and open **Settings**. Preview your changes and choose **Save changes**.
 
 ## Updates
 
