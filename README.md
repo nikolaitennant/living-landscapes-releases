@@ -2,7 +2,11 @@
 
 A new landscape each morning. The light follows the sun where you are, from the first light on a dune to the last shadows of the evening.
 
-**[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Try the daylight preview](https://nikolaitennant.com/projects/living-landscapes/) · [Release notes](https://github.com/nikolaitennant/living-landscapes-releases/releases) · [Support](https://nikolaitennant.com/contact/)
+**[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Try the daylight preview](https://nikolaitennant.com/projects/living-landscapes/) · [Support](https://nikolaitennant.com/contact/)
+
+**macOS 13 or later** · Apple silicon and Intel · No account required
+
+This is the official GitHub download for Living Landscapes. The [website](https://nikolaitennant.com/projects/living-landscapes/) links to the same Developer ID–signed, Apple-notarised Mac app.
 
 [![Early morning light on a ridge of sand in the Namib Desert](https://nikolaitennant.com/projects/living-landscapes/dunes/0500.webp)](https://nikolaitennant.com/projects/living-landscapes/)
 
@@ -10,9 +14,7 @@ A new landscape each morning. The light follows the sun where you are, from the 
 
 ## Install
 
-Requires **macOS 13 or later** on Apple silicon or Intel. The Mac app is signed with Developer ID and notarised by Apple.
-
-1. Download **Living-Landscapes.zip** from the link above. GitHub’s automatically generated “Source code” archives contain this repository’s documentation.
+1. Choose **Download for Mac** above, or open [Releases](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) and select **Living-Landscapes.zip** under **Assets**. GitHub’s “Source code” archives contain only this repository’s documentation.
 2. Open the ZIP, move **Living Landscapes** to Applications and launch it.
 3. Select the mountains in the menu bar. Choose a scene, preview the week or adjust the motion. The **?** button opens the guide.
 
