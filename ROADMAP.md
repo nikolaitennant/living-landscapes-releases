@@ -4,19 +4,21 @@ Living Landscapes is free to use. You can [download the current release](https:/
 
 ## In testing
 
-These features are in a development build. They are absent from the 6.1 download. Timing and scope may change.
+Version 7.0 is in private testing. [Explore the web preview](https://nikolaitennant.com/projects/living-landscapes/) to see what’s changing. The free download is still 6.1.
 
 | Area | What you can expect from the experiment |
 | --- | --- |
 | Your photographs | Preview a JPEG or HEIC through the day. Estimate depth on the Mac to let terrain cast shadows. |
+| Films | Browse 89 views with recorded footage. Trim, crop and crossfade your own videos into silent loops. |
 | Personal logos | Place your own mark in a scene and try changing light, materials and water reflections. |
 | Landscape library | Search by place, save favourites, preview a date and rotate through a collection. |
+| Personal library | [Try a sample transfer](https://nikolaitennant.com/projects/living-landscapes/#sync). Save favourites and settings, choose whether to include photos and logos, and preview a setup before applying it on another Mac. |
 | Weather | Choose an offline effect or opt in to a forecast for a city you select. |
 | Multiple displays | Keep a favourite view on one display and let the others show related scenes. |
 | Power use | Reduce rendering when a desktop is covered and adapt playback to battery and heat. |
-| Optional developer tools | Make account names, cached readings and upcoming resets easier to read. |
+| Optional developer tools | Try different layouts and glass styles, reorder accounts and hide the widget while presenting. |
 
-I am checking camera depth, monitor reconnection, battery use and the installation experience before the next release. The wallpaper will continue to work without a developer account.
+Before release I’ll check restoration on a second Mac, monitor reconnection, battery use and installation over older versions. In 7.0 you can add your own artwork without signing in.
 
 ## Give feedback
 

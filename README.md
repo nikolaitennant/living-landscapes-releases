@@ -16,7 +16,9 @@ This is the public download and documentation repository. The application source
 
 [Drag the clock across Lake Tahoe](https://nikolaitennant.com/projects/living-landscapes/) to see how a Mac can estimate depth from a single imported photograph. Switch to the Namib dunes at night, then watch [a sample logo cast a shadow across the grass](https://nikolaitennant.com/projects/living-landscapes/#motion) in Thursday’s clip.
 
-The next version adds local photo and video imports, silent loop editing, optional weather, separate scenes for each display and one Settings window. Compare [three styles of the Claude Code and Codex widget](https://nikolaitennant.com/projects/living-landscapes/#usage) using example accounts.
+In the private Mac build you can import a photo or film, edit a silent loop, add weather and choose a different scene for each display. Compare [three styles of the Claude Code and Codex widget](https://nikolaitennant.com/projects/living-landscapes/#usage) using example accounts.
+
+[Try moving a setup to another Mac](https://nikolaitennant.com/projects/living-landscapes/#sync). The browser demo lets you take a photo, leave a logo behind or bring both. The private 7.0 pilot uses an optional personal library for favourites, sky, motion and the artwork you choose. Sync starts off. The free 6.1 download keeps your setup on the Mac.
 
 ## Available in 6.1
 
@@ -61,7 +63,7 @@ To resume original conversations in the same tool, choose **Share history & memo
 
 Some scenes use footage downloaded from Apple. Image and software credits ship with the app.
 
-For help, [contact Nikolai](https://nikolaitennant.com/contact/) with the macOS version, app version and steps to reproduce the problem. Keep account details, sign-in files, tokens and sensitive screenshots out of public issues.
+Read the [privacy policy](https://nikolaitennant.com/projects/living-landscapes/privacy/) for details of local storage and optional sync. For help, [contact Nikolai](https://nikolaitennant.com/contact/) with the macOS version, app version and steps to reproduce the problem. Keep account details, sign-in files, tokens and sensitive screenshots out of public issues.
 
 ## Licence and credits
 

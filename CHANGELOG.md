@@ -2,6 +2,8 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
+For a look ahead at the private [7.0 preview](https://nikolaitennant.com/projects/living-landscapes/), see the [roadmap](ROADMAP.md).
+
 ## [6.1](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v6.1) · 14 December 2026
 
 - New Claude Code and Codex accounts start with separate chats and memory. Existing settings stay as they are.
