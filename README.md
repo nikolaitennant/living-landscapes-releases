@@ -1,8 +1,8 @@
 # Living Landscapes for Mac
 
-A new landscape each morning. The light follows the sun where you are, from the first light on a dune to the last shadows of the evening.
+A new landscape each morning, lit by the sun where you live. **6.1 is the free Mac download.** [Try the 7.0 preview in your browser](https://nikolaitennant.com/projects/living-landscapes/) while the next version is in private testing.
 
-**[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Try the daylight preview](https://nikolaitennant.com/projects/living-landscapes/) · [Support](https://nikolaitennant.com/contact/)
+**[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
 
 **Free** · macOS 13 or later · Apple silicon and Intel · No account required
 
@@ -12,7 +12,13 @@ This is the public download and documentation repository. The application source
 
 *The app renders the dunes for 05:00 on 21 June in London. [Sculpted dunes](https://unsplash.com/photos/0s9oD70F-l4) by Andrew Svk, cropped and relit under the [Unsplash License](https://unsplash.com/license).*
 
-## On your desktop
+## Preview Living Landscapes 7.0
+
+[Drag the clock across Lake Tahoe](https://nikolaitennant.com/projects/living-landscapes/) to see how a Mac can estimate depth from a single imported photograph. Switch to the Namib dunes at night, then watch [a sample logo cast a shadow across the grass](https://nikolaitennant.com/projects/living-landscapes/#motion) in Thursday’s clip.
+
+The next version adds local photo and video imports, silent loop editing, optional weather, separate scenes for each display and one Settings window. Compare [three styles of the Claude Code and Codex widget](https://nikolaitennant.com/projects/living-landscapes/#usage) using example accounts.
+
+## Available in 6.1
 
 Choose from 117 scenes and keep one in place or let the landscape change each morning. Preview the week, watch shadows travel across the dunes and adjust how much the water and grass move. [See the light and motion demos](https://nikolaitennant.com/projects/living-landscapes/#motion).
 
