@@ -4,13 +4,21 @@ A new landscape each morning. The light follows the sun where you are, from the 
 
 **[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Try the daylight preview](https://nikolaitennant.com/projects/living-landscapes/) · [Support](https://nikolaitennant.com/contact/)
 
-**macOS 13 or later** · Apple silicon and Intel · No account required
+**Free** · macOS 13 or later · Apple silicon and Intel · No account required
 
-This is the official GitHub download for Living Landscapes. The [website](https://nikolaitennant.com/projects/living-landscapes/) links to the same Developer ID–signed, Apple-notarised Mac app.
+This is the public download and documentation repository. The application source stays private. The [website](https://nikolaitennant.com/projects/living-landscapes/) links to the same Developer ID–signed, Apple-notarised Mac app.
 
 [![Early morning light on a ridge of sand in the Namib Desert](https://nikolaitennant.com/projects/living-landscapes/dunes/0500.webp)](https://nikolaitennant.com/projects/living-landscapes/)
 
 *The app renders the dunes for 05:00 on 21 June in London. [Sculpted dunes](https://unsplash.com/photos/0s9oD70F-l4) by Andrew Svk, cropped and relit under the [Unsplash License](https://unsplash.com/license).*
+
+## On your desktop
+
+Choose from 117 scenes and keep one in place or let the landscape change each morning. Preview the week, watch shadows travel across the dunes and adjust how much the water and grass move. [See the light and motion demos](https://nikolaitennant.com/projects/living-landscapes/#motion).
+
+If you use Claude Code or Codex, an optional card shows how much of each allowance is left and when it resets.
+
+[Release history](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Free-use licence](LICENSE)
 
 ## Install
 
@@ -48,3 +56,7 @@ To resume original conversations in the same tool, choose **Share history & memo
 Some scenes use footage downloaded from Apple. Image and software credits ship with the app.
 
 For help, [contact Nikolai](https://nikolaitennant.com/contact/) with the macOS version, app version and steps to reproduce the problem. Keep account details, sign-in files, tokens and sensitive screenshots out of public issues.
+
+## Licence and credits
+
+Nikolai Tennant develops Living Landscapes. The [licence](LICENSE) allows free personal and internal work use of the app. Share the download link so others get the signed release. Third-party software and artwork retain their own terms.
