@@ -2,16 +2,16 @@
 
 Living Landscapes is free to use. You can [download the current release](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) without an account. The [changelog](CHANGELOG.md) lists what each version includes.
 
-## Available in 7.0
+## Available in 7.1
 
 [See the app in action](https://nikolaitennant.com/projects/living-landscapes/) or read the [release notes](CHANGELOG.md).
 
 | Area | What you can do |
 | --- | --- |
 | Your photographs | Preview a JPEG or HEIC through the day. Estimate depth on the Mac to let terrain cast shadows. |
-| Films | Browse 89 views with recorded footage. Trim, crop and crossfade your own videos into silent loops. |
+| Films | Browse 89 views with footage, including 23 camera glides and the full Tahiti wave. Trim, crop and crossfade your own videos into silent loops. |
 | Personal logos | Place your own mark in a scene and try changing light, materials and water reflections. |
-| Landscape library | Search by place, save favourites, preview a date and rotate through a collection. |
+| Landscape library | Browse 109 landscapes by terrain, save favourites, preview a date and rotate through a collection. |
 | Personal library | [Try a sample transfer](https://nikolaitennant.com/projects/living-landscapes/#sync). Save favourites and settings, choose whether to include photos and logos, and preview a setup before applying it on another Mac. |
 | Weather | Choose an offline effect or opt in to a forecast for a city you select. |
 | Multiple displays | Keep a favourite view on one display and let the others show related scenes. |
@@ -21,7 +21,7 @@ Living Landscapes is free to use. You can [download the current release](https:/
 ## Next areas to explore
 
 - Keep the moon and stars behind fine branches as the view moves.
-- Improve the join in short film loops and the lighting of water reflections.
+- Review more shots for continuous playback and improve how reflections follow the water.
 - Compare battery use across different displays, frame rates and window layouts.
 - Check that a saved setup still looks right when restored to a Mac with a different screen size.
 

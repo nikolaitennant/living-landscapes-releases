@@ -2,6 +2,13 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
+## [7.1](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.1) · 16 December 2026
+
+- Follow a 72-second camera glide over Patagonia and 22 other aerial views. Watch surf and wildlife move forwards for a minute before the camera settles and the daylight continues to change.
+- Choose animated photos or recorded videos. Replace a short recording from the preview and keep watching the previous clip until the new one is ready.
+- Browse 109 landscapes by terrain. Thursday takes you to Neist Point on the Isle of Skye. Existing favourites, display pins and fixed scenes still work.
+- See snow vary in depth and speed. Low sunlight no longer creates a duplicate outline above mountain ridges.
+
 ## [7.0](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.0) · 15 December 2026
 
 - Find 117 landscapes in one Settings window, including 89 views with footage. Watch the 56-second Tahiti wave or trim a silent loop from your own video.

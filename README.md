@@ -1,6 +1,6 @@
 # Living Landscapes for Mac
 
-Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.0** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
+Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.1** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
 
 **[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
 
@@ -14,9 +14,11 @@ This is the public download and documentation repository. The application source
 
 ## Choose a landscape
 
-An **animated photo** starts with a single image. The app adds light, moving shadows and effects such as ripples. A **recorded video** plays the motion the camera captured. Of the 117 views, 89 have video available.
+An **animated photo** starts with a single image. The app adds light, moving shadows and effects such as ripples. A **recorded video** plays the motion the camera captured. The library has 109 views, including 89 with recorded footage.
 
-Keep a favourite in place, set up different views for each display or let the app choose a new scene every morning. Under **Settings → Landscapes → Films**, try **Full wave** on a Tahiti surf close-up.
+Keep a favourite in place, set up different views for each display or let the app choose a new scene every morning. In **Settings → Landscapes**, choose **Recorded videos** to see which recordings are available offline.
+
+Try **Patagonian Peaks** for a 72-second glide. Choose **Download video** or, if you have the old short clip, **Get 72s video**. The app keeps the existing clip until the new one is ready. For surf, try **Tahiti reef break · Full wave** to watch the crest break into foam.
 
 [Drag the clock over Lake Tahoe](https://nikolaitennant.com/projects/living-landscapes/) to see the light change on a single photograph. Import your own photo or video, trim a silent loop and add weather. On macOS 14 or later, the app can estimate depth on your Mac to cast shadows across the terrain.
 
