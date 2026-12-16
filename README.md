@@ -14,11 +14,13 @@ This is the public download and documentation repository. The application source
 
 ## Choose a landscape
 
-Choose from 117 landscapes, including 89 views with recorded footage. Keep a favourite in place, set up different views for each display or let the app choose a new scene every morning. Under **Settings → Landscapes → Films**, try **Full wave** on a Tahiti surf close-up.
+An **animated photo** starts with a single image. The app adds light, moving shadows and effects such as ripples. A **recorded video** plays the motion the camera captured. Of the 117 views, 89 have video available.
+
+Keep a favourite in place, set up different views for each display or let the app choose a new scene every morning. Under **Settings → Landscapes → Films**, try **Full wave** on a Tahiti surf close-up.
 
 [Drag the clock over Lake Tahoe](https://nikolaitennant.com/projects/living-landscapes/) to see the light change on a single photograph. Import your own photo or video, trim a silent loop and add weather. On macOS 14 or later, the app can estimate depth on your Mac to cast shadows across the terrain.
 
-Drop a logo onto the preview in **Appearance**. Keep its original colours or let a tint change with the daylight. [Watch a logo cast a shadow across the grass](https://nikolaitennant.com/projects/living-landscapes/#motion) in Thursday’s clip.
+Drop a logo onto the preview in **Appearance**. Keep its original colours or let a tint change with the daylight. [Watch a logo cast a shadow across the track](https://nikolaitennant.com/projects/living-landscapes/#motion) in Thursday’s clip.
 
 ## Move to another Mac
 
@@ -40,9 +42,9 @@ If you use Claude Code or Codex, [compare widget styles](https://nikolaitennant.
 
 ## Updates
 
-Starting with 6.1, the app checks for updates at launch, after your Mac wakes and every 30 minutes while running. Open **?** in the control panel to change this setting or choose **Check for updates**. Sparkle verifies the signed feed and the download. You decide when to install.
+Open **Settings → General → Updates** and choose **Check for Updates…**. If an update is ready, choose **Update now**. You decide when to install it.
 
-If you still use version 1.0, quit it and install the latest ZIP once to enable in-app updates.
+With **Check automatically** on, Living Landscapes checks at launch, when your Mac wakes and every 30 minutes while running. Sparkle verifies the update feed and download.
 
 <details>
 <summary>Verify a download</summary>
