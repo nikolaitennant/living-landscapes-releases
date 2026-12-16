@@ -20,7 +20,7 @@ Keep a favourite in place, set up different views for each display or let the ap
 
 [Drag the clock over Lake Tahoe](https://nikolaitennant.com/projects/living-landscapes/) to see the light change on a single photograph. Import your own photo or video, trim a silent loop and add weather. On macOS 14 or later, the app can estimate depth on your Mac to cast shadows across the terrain.
 
-Drop a logo onto the preview in **Appearance**. Keep its original colours or let a tint change with the daylight. [Watch a logo cast a shadow across the track](https://nikolaitennant.com/projects/living-landscapes/#motion) in Thursday’s clip.
+Drop a logo onto the preview in **Appearance**. Keep its original colours or let a tint change with the daylight. [Watch the AlphaX logo reflect in the water off Skye](https://nikolaitennant.com/projects/living-landscapes/?day=thursday#motion) in Thursday’s clip.
 
 ## Move to another Mac
 
