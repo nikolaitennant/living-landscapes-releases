@@ -2,6 +2,14 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
+## [7.2](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.2) · 17 December 2026
+
+- Watch 24 hours of light in a single 15-second preview. Follow the Neist Point lighthouse as it lights up at dusk, or try the moon and stars on the full Patagonian Peaks flight.
+- Choose a film quality, see how much space a video will take and manage downloads. Cancel a stalled transfer and keep the previous video until the replacement is ready.
+- Share a playback clock across matching displays, check frame rates and refresh a stale wallpaper. Optional rotation takes the time of day into account. Scene changes fade between views.
+- Adjust logo contrast to the area behind it. Check the age of account readings and why they are delayed. Use app shortcuts to change the scene, pause motion or hide the card.
+- Label imported photos and videos made with AI. Weather requests respect provider delays when you switch cities.
+
 ## [7.1](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.1) · 16 December 2026
 
 - Follow a 72-second camera glide over Patagonia and 22 other aerial views. Watch surf and wildlife move forwards for a minute before the camera settles and the daylight continues to change.

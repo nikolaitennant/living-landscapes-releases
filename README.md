@@ -1,6 +1,6 @@
 # Living Landscapes for Mac
 
-Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.1** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
+Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.2** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
 
 **[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
 
@@ -18,7 +18,11 @@ An **animated photo** starts with a single image. The app adds light, moving sha
 
 Keep a favourite in place, set up different views for each display or let the app choose a new scene every morning. In **Settings → Landscapes**, choose **Recorded videos** to see which recordings are available offline.
 
+For a quick tour, download the **Neist Point** video and choose **Play a day**. Watch the lighthouse come on at dusk as the camera flies along the coast. Drag the clock to linger at sunset. This 15-second preview leaves your desktop schedule alone.
+
 Try **Patagonian Peaks** for a 72-second glide. Choose **Download video** or, if you have the old short clip, **Get 72s video**. The app keeps the existing clip until the new one is ready. For surf, try **Tahiti reef break · Full wave** to watch the crest break into foam.
+
+Choose **Compact** for smaller files, **Balanced** for up to 4K at 60 fps or **Original** for up to 4K at 120 fps. A smaller file can still require the full download. **Downloads** shows each saved film and lets you set a storage limit.
 
 [Drag the clock over Lake Tahoe](https://nikolaitennant.com/projects/living-landscapes/) to see the light change on a single photograph. Import your own photo or video, trim a silent loop and add weather. On macOS 14 or later, the app can estimate depth on your Mac to cast shadows across the terrain.
 
@@ -35,6 +39,12 @@ Google sign-in requests identity and email only. The app uses Firebase for your 
 If you use Claude Code or Codex, [compare widget styles](https://nikolaitennant.com/projects/living-landscapes/#usage) with sample accounts. Reorder the accounts, see when allowances reset or hide the widget for a presentation.
 
 [Release history](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Free-use licence](LICENSE)
+
+## Display controls
+
+Matching displays use the same video clock. Open **Settings → Displays** to see the frame rate and what limits it. Use **Repair wallpaper** to refresh a stale picture while keeping your settings.
+
+With Living Landscapes active, use **⇧⌘N** for the next landscape, **⇧⌘P** to pause or resume, **⇧⌘U** to hide or show account usage and **⌘,** for Settings.
 
 ## Install
 
