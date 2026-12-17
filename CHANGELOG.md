@@ -2,6 +2,13 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
+## [7.4](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.4) · 17 December 2026
+
+- Use **Smart Loop** to find where the motion at either end of a video lines up. Preview the join and save a silent copy. Analysis runs on your Mac.
+- Set video speed and smoothness separately. Automatic adapts to battery power, with manual limits still available.
+- Search by name and place, show only offline films and see every schedule option together at the bottom of Landscapes.
+- Preview controls wrap in smaller windows. The app reuses graphics resources between previews and draws fewer frames when windows cover most of a display.
+
 ## [7.3](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.3) · 17 December 2026
 
 - Choose **Preview** in the menu bar to try a view and change the light inside Settings. Keep your edits as you switch sections.

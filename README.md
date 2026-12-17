@@ -1,6 +1,6 @@
 # Living Landscapes for Mac
 
-Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.3** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
+Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.4** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
 
 **[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
 
@@ -18,7 +18,7 @@ An **animated photo** starts with a single image. The app adds light, moving sha
 
 Click **Preview** in the menu bar panel. The preview opens inside Settings, with a clock you can drag through the day. For your own photo or video, Preview opens **Motion**.
 
-In **Landscapes**, choose **Recorded videos** to see offline films. The **On save** menu lets you use a view for today, keep it, or rotate a collection. Leave **Keep schedule** selected to browse without replacing your wallpaper.
+In **Landscapes**, search by name and place or turn on **Offline videos** to see recordings ready on your Mac. The four choices at the bottom let you keep your schedule, use a view for today, keep it, or rotate a collection. Leave **Keep schedule** selected to browse without replacing your wallpaper.
 
 For a quick tour, download the **Neist Point** video and choose **Play a day**. Watch the lighthouse come on at dusk as the camera flies along the coast. Drag the clock to linger at sunset. This 15-second preview leaves your desktop schedule alone.
 
@@ -26,11 +26,19 @@ Try **Patagonian Peaks** for a 72-second glide. Choose **Download video** or, if
 
 Turn on the moon and stars in **Weather** and choose **Preview midnight**. On the full **Sandstone Pillars** video, watch the rock pass in front of the moon. The full **Patagonian Peaks** flight supports the same sky effects.
 
-Choose **Compact** for smaller files, **Balanced** for up to 4K at 60 fps or **Original** for up to 4K at 120 fps. A smaller file can still require the full download. **Downloads** shows each saved film and lets you set a storage limit.
+Choose **Compact** for smaller files, **Balanced** for up to 4K at 60 fps or **Highest** for up to 4K at 120 fps. A smaller file can still require the full download. **Downloads** shows each saved film and lets you set a storage limit.
 
 [Drag the clock over Lake Tahoe](https://nikolaitennant.com/projects/living-landscapes/) to see the light change on a single photograph. Import your own photo or video, trim a silent loop and add weather. On macOS 14 or later, the app can estimate depth on your Mac to cast shadows across the terrain.
 
 Drop a logo onto the preview in **Appearance**. Keep its original colours or let a tint change with the daylight. [Watch the AlphaX logo reflect in the water off Skye](https://nikolaitennant.com/projects/living-landscapes/?day=thursday#motion) in Thursday’s clip.
+
+## Find a smoother loop
+
+Open **Edit loop…** on your own video, choose at least two seconds and click **Smart Loop**. You can also try **Smart Loop…** under a downloaded landscape when using the catalogue.
+
+The app looks for matching movement near the two ends. It can trim a little footage, align a small camera shift and blend the transition. The analysis runs on your Mac. If the ends already line up or the scene changes too much, it leaves the selection alone.
+
+Select **Preview loop**, then **Watch join** to check the transition again. **Set wallpaper** saves a silent personal copy on this Mac and pauses rotation on all displays. The original file stays intact. **Restore landscapes…** brings your schedule back.
 
 ## Move to another Mac
 
@@ -45,6 +53,8 @@ If you use Claude Code or Codex, [compare widget styles](https://nikolaitennant.
 [Release history](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Free-use licence](LICENSE)
 
 ## Display controls
+
+Open **Motion** to change video speed. Leave **Smoothness** on **Automatic** to save power on battery. Higher frame rates can make movement smoother when both the footage and the display support them. Manual limits range from 15 to 120 fps.
 
 Matching displays use the same video clock. Open **Settings → Displays → Live playback** to see the frame rate and what limits it. Use **Repair wallpaper** to refresh a stale picture while keeping your settings.
 
