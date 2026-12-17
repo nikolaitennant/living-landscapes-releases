@@ -2,6 +2,11 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
+## [7.5.1](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.5.1) · 17 December 2026
+
+- The preview clock, display selector and full usage card now fit smaller Settings windows. Help uses the full page width.
+- Mission Control gets a fresh still when the scene or lighting changes. Visit each desktop once after updating to refresh its picture.
+
 ## [7.5](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.5) · 17 December 2026
 
 - See the sun, moon and stars over Acadia shoreline, Scottish loch and Neist Point lighthouse. The sky follows the distant hills, and trees or clouds can hide the lights.

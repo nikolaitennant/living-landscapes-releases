@@ -1,6 +1,6 @@
 # Living Landscapes for Mac
 
-Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.5** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
+Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.5.1** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
 
 **[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
 
@@ -58,7 +58,9 @@ If you use Claude Code or Codex, [compare widget styles](https://nikolaitennant.
 
 Open **Motion** to change video speed. Leave **Smoothness** on **Automatic** to save power on battery. Higher frame rates can make movement smoother when both the footage and the display support them. Manual limits range from 15 to 120 fps.
 
-Matching displays use the same video clock. Open **Settings → Displays → Live playback** to see the frame rate and what limits it. Use **Repair wallpaper** to refresh a stale picture while keeping your settings.
+Matching displays use the same video clock. Open **Settings → Displays → Live playback** to see the frame rate and what limits it.
+
+If Mission Control shows last night’s picture, visit each desktop and give it a few seconds to refresh. If a desktop still looks wrong, open **Settings → Displays → Repair wallpaper** there. Your settings stay in place.
 
 With Living Landscapes active, use **⇧⌘N** for the next landscape, **⇧⌘P** to pause or resume, **⇧⌘U** to hide or show account usage and **⌘,** for Settings.
 
