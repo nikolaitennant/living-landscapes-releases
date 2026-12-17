@@ -2,6 +2,13 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
+## [7.6](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.6) · 17 December 2026
+
+- Click a landscape and save to see it today. Your usual schedule resumes tomorrow. You can also keep the view, rotate a collection or save just your other edits.
+- Try mist, rain and falling snow on the full videos of Patagonian Peaks, Sandstone Pillars, Acadia shoreline, Scottish loch and Neist Point lighthouse. Weather explains what the current view supports.
+- Find **Snow on slopes** under Conditions on both Icelandic highland photos. Compare January with July.
+- Resize Settings without a jump in the preview. The menu bar shows your daylight location and clears the save message.
+
 ## [7.5.1](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.5.1) · 17 December 2026
 
 - The preview clock, display selector and full usage card now fit smaller Settings windows. Help uses the full page width.

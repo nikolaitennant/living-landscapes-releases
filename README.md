@@ -1,6 +1,6 @@
 # Living Landscapes for Mac
 
-Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.5.1** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
+Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.6** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
 
 **[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
 
@@ -18,7 +18,13 @@ An **animated photo** starts with a single image. The app adds light, moving sha
 
 Click **Preview** in the menu bar panel. The preview opens inside Settings, with a clock you can drag through the day. For your own photo or video, Preview opens **Motion**.
 
-In **Landscapes**, search by name and place or turn on **Offline videos** to see recordings ready on your Mac. The four choices at the bottom let you keep your schedule, use a view for today, keep it, or rotate a collection. Leave **Keep schedule** selected to browse without replacing your wallpaper.
+In **Landscapes**, search by name and place or turn on **Offline videos** to see recordings ready on your Mac. Click a landscape and choose **Save changes** to use it today. Your usual schedule resumes tomorrow.
+
+- Choose **Keep this view** to use it until you pick another one.
+- Choose **Rotate collection** to start a new rotation.
+- Choose **Keep schedule** after browsing to save only your other edits.
+
+If a display is pinned, choose **Displays → Follow schedule** to let it change with the others. If you’re using your own photo or video, restore landscapes first.
 
 For a quick tour, download the **Neist Point** video and choose **Play a day**. Watch the lighthouse come on at dusk as the camera flies along the coast. Drag the clock to linger at sunset. This 15-second preview leaves your desktop schedule alone.
 
@@ -27,6 +33,10 @@ Try **Patagonian Peaks** for a 72-second glide. Choose **Download video** or, if
 [Watch moonlight on the waves off Acadia](https://nikolaitennant.com/projects/living-landscapes/#moonlight). In the app choose **Acadia shoreline** or **Scottish loch**, turn on the moon and stars in **Weather** and choose **Preview midnight**. Low sunlight and moonlight reflect off water. The ripples in the recording shape the reflection. On photos the reflection moves with the simulated waves.
 
 Three other films support the sky controls. At **Neist Point lighthouse** watch the beacon stay on the tower while the sky moves with the distant cliffs. On the full **Sandstone Pillars** video, the nearer rocks pass in front of the moon. In **Patagonian Peaks**, the sky follows the mountain ridge. Cloud, lunar phase and screen shape affect how much you see.
+
+Open **Weather → Conditions** to see which effects work on your view. Mist, rain and falling snow follow the camera in the five full videos above. Other videos use cloud cover for those effects. Try **Animate photo** for more options. Dunes stay dry, warmer landscapes skip snow, and underwater views and lava keep their own lighting.
+
+On the two Icelandic highland photos, try **Snow on slopes** in January. Snow can cover the ground even on a clear day. Choose **Falling snow** for flakes in the air.
 
 Choose **Compact** for smaller files, **Balanced** for up to 4K at 60 fps or **Highest** for up to 4K at 120 fps. A smaller file can still require the full download. **Downloads** shows each saved film and lets you set a storage limit.
 

@@ -2,7 +2,7 @@
 
 Living Landscapes is free to use. You can [download the current release](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) without an account. The [changelog](CHANGELOG.md) lists what each version includes.
 
-## Available in 7.5.1
+## Available in 7.6
 
 [See the app in action](https://nikolaitennant.com/projects/living-landscapes/) or read the [release notes](CHANGELOG.md).
 
@@ -16,7 +16,8 @@ Living Landscapes is free to use. You can [download the current release](https:/
 | Downloads | Choose video quality, see transfer and processing progress, and set a storage limit. |
 | Films | Browse 89 views with footage, including 23 camera glides and the full Tahiti wave. Smart Loop follows a changing camera shift and adjusts the blend. Preview the join before applying it. |
 | Personal logos | Adapt contrast to the area behind your logo. Try changing light, materials and water reflections. |
-| Landscape library | Search 109 landscapes by name or place, filter for offline videos, save favourites and choose a schedule. |
+| Landscape library | Search 109 landscapes by name or place, filter for offline videos and save favourites. Pick a view for today without losing tomorrow’s schedule. |
+| Weather | Check what works on each view. Try mist, rain or falling snow on five videos and seasonal snow on the Icelandic highland photos. |
 | Personal library | [Try a sample transfer](https://nikolaitennant.com/projects/living-landscapes/#sync). Save favourites and settings, choose whether to include photos and logos, and preview a setup before applying it on another Mac. |
 | Weather | Choose an offline effect or opt in to a forecast for a city you select. |
 | Multiple displays | Keep a favourite view on one display and let the others show related scenes. |
