@@ -2,6 +2,13 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
+## [7.3](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.3) · 17 December 2026
+
+- Choose **Preview** in the menu bar to try a view and change the light inside Settings. Keep your edits as you switch sections.
+- Find wallpaper tools together, manage Google sign-in in **General**, and customise Claude and Codex in **Usage widget**. Small windows keep the section names visible.
+- Check for updates beside the installed version in the menu bar panel.
+- Watch the moon pass behind the rocks in the full **Sandstone Pillars** video.
+
 ## [7.2](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.2) · 17 December 2026
 
 - Watch 24 hours of light in a single 15-second preview. Follow the Neist Point lighthouse as it lights up at dusk, or try the moon and stars on the full Patagonian Peaks flight.

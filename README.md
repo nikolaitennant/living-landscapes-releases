@@ -1,6 +1,6 @@
 # Living Landscapes for Mac
 
-Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.2** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
+Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.3** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
 
 **[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
 
@@ -16,11 +16,15 @@ This is the public download and documentation repository. The application source
 
 An **animated photo** starts with a single image. The app adds light, moving shadows and effects such as ripples. A **recorded video** plays the motion the camera captured. The library has 109 views, including 89 with recorded footage.
 
-Keep a favourite in place, set up different views for each display or let the app choose a new scene every morning. In **Settings → Landscapes**, choose **Recorded videos** to see which recordings are available offline.
+Click **Preview** in the menu bar panel. The preview opens inside Settings, with a clock you can drag through the day. For your own photo or video, Preview opens **Motion**.
+
+In **Landscapes**, choose **Recorded videos** to see offline films. The **On save** menu lets you use a view for today, keep it, or rotate a collection. Leave **Keep schedule** selected to browse without replacing your wallpaper.
 
 For a quick tour, download the **Neist Point** video and choose **Play a day**. Watch the lighthouse come on at dusk as the camera flies along the coast. Drag the clock to linger at sunset. This 15-second preview leaves your desktop schedule alone.
 
 Try **Patagonian Peaks** for a 72-second glide. Choose **Download video** or, if you have the old short clip, **Get 72s video**. The app keeps the existing clip until the new one is ready. For surf, try **Tahiti reef break · Full wave** to watch the crest break into foam.
+
+Turn on the moon and stars in **Weather** and choose **Preview midnight**. On the full **Sandstone Pillars** video, watch the rock pass in front of the moon. The full **Patagonian Peaks** flight supports the same sky effects.
 
 Choose **Compact** for smaller files, **Balanced** for up to 4K at 60 fps or **Original** for up to 4K at 120 fps. A smaller file can still require the full download. **Downloads** shows each saved film and lets you set a storage limit.
 
@@ -36,13 +40,13 @@ Google sign-in requests identity and email only. The app uses Firebase for your 
 
 ## Optional usage widget
 
-If you use Claude Code or Codex, [compare widget styles](https://nikolaitennant.com/projects/living-landscapes/#usage) with sample accounts. Reorder the accounts, see when allowances reset or hide the widget for a presentation.
+If you use Claude Code or Codex, [compare widget styles](https://nikolaitennant.com/projects/living-landscapes/#usage) with sample accounts. In **Settings → Usage widget**, reorder the accounts, see when allowances reset or hide the widget for a presentation.
 
 [Release history](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Free-use licence](LICENSE)
 
 ## Display controls
 
-Matching displays use the same video clock. Open **Settings → Displays** to see the frame rate and what limits it. Use **Repair wallpaper** to refresh a stale picture while keeping your settings.
+Matching displays use the same video clock. Open **Settings → Displays → Live playback** to see the frame rate and what limits it. Use **Repair wallpaper** to refresh a stale picture while keeping your settings.
 
 With Living Landscapes active, use **⇧⌘N** for the next landscape, **⇧⌘P** to pause or resume, **⇧⌘U** to hide or show account usage and **⌘,** for Settings.
 
@@ -54,9 +58,9 @@ With Living Landscapes active, use **⇧⌘N** for the next landscape, **⇧⌘P
 
 ## Updates
 
-Open **Settings → General → Updates** and choose **Check for Updates…**. If an update is ready, choose **Update now**. You decide when to install it.
+Click the menu bar icon and choose **Check for Updates…** beside the installed version. If an update is ready, choose **Update now**. You decide when to install it.
 
-With **Check automatically** on, Living Landscapes checks at launch, when your Mac wakes and every 30 minutes while running. Sparkle verifies the update feed and download.
+By default, Living Landscapes checks at launch, after your Mac wakes and every 30 minutes while running. Change this in **Settings → General → Updates**. Sparkle verifies the update feed and download.
 
 <details>
 <summary>Verify a download</summary>
