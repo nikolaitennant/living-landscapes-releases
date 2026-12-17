@@ -2,6 +2,12 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
+## [7.5](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.5) · 17 December 2026
+
+- See the sun, moon and stars over Acadia shoreline, Scottish loch and Neist Point lighthouse. The sky follows the distant hills, and trees or clouds can hide the lights.
+- Watch the water reflect a low sun, moonlight or your logo. The reflections follow recorded waves in videos and the same swell as the water in animated photos.
+- Use Smart Loop for footage with a slight change in camera speed. It checks movement in both directions and can adjust the alignment and length of the blend on your Mac.
+
 ## [7.4](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.4) · 17 December 2026
 
 - Use **Smart Loop** to find where the motion at either end of a video lines up. Preview the join and save a silent copy. Analysis runs on your Mac.

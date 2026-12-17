@@ -2,18 +2,18 @@
 
 Living Landscapes is free to use. You can [download the current release](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) without an account. The [changelog](CHANGELOG.md) lists what each version includes.
 
-## Available in 7.4
+## Available in 7.5
 
 [See the app in action](https://nikolaitennant.com/projects/living-landscapes/) or read the [release notes](CHANGELOG.md).
 
 | Area | What you can do |
 | --- | --- |
 | Menu bar | Preview the scene inside Settings and check for a new version. |
-| Open skies | Add the sun, moon and stars to photos with open sky and the full Patagonian Peaks and Sandstone Pillars films. |
+| Open skies | Add the sun, moon and stars to photos with open sky and five videos. See low sunlight and moonlight on the water in Acadia shoreline, Scottish loch and Neist Point lighthouse. |
 | Your photographs | Preview a JPEG or HEIC through the day. Estimate depth on the Mac to let terrain cast shadows. |
 | Day preview | Choose Play a day on a downloaded film of at least 15 seconds. Hold the light at any hour or replay the day. |
 | Downloads | Choose video quality, see transfer and processing progress, and set a storage limit. |
-| Films | Browse 89 views with footage, including 23 camera glides and the full Tahiti wave. Try Smart Loop to match motion in recorded footage and replay the join. |
+| Films | Browse 89 views with footage, including 23 camera glides and the full Tahiti wave. Smart Loop follows a changing camera shift and adjusts the blend. Preview the join before applying it. |
 | Personal logos | Adapt contrast to the area behind your logo. Try changing light, materials and water reflections. |
 | Landscape library | Search 109 landscapes by name or place, filter for offline videos, save favourites and choose a schedule. |
 | Personal library | [Try a sample transfer](https://nikolaitennant.com/projects/living-landscapes/#sync). Save favourites and settings, choose whether to include photos and logos, and preview a setup before applying it on another Mac. |
@@ -24,8 +24,8 @@ Living Landscapes is free to use. You can [download the current release](https:/
 
 ## Next areas to explore
 
-- Keep the moon and stars behind fine branches as the view moves.
-- Review more shots for continuous playback and improve how reflections follow the water.
+- Test moving forest canopies and more shots with passing cloud.
+- Compare more camera moves and breaking waves before expanding continuous playback.
 - Compare battery use across different displays, frame rates and window layouts.
 - Check that a saved setup still looks right when restored to a Mac with a different screen size.
 

@@ -1,6 +1,6 @@
 # Living Landscapes for Mac
 
-Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.4** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
+Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.5** follows the sun where you live. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
 
 **[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
 
@@ -24,7 +24,9 @@ For a quick tour, download the **Neist Point** video and choose **Play a day**. 
 
 Try **Patagonian Peaks** for a 72-second glide. Choose **Download video** or, if you have the old short clip, **Get 72s video**. The app keeps the existing clip until the new one is ready. For surf, try **Tahiti reef break · Full wave** to watch the crest break into foam.
 
-Turn on the moon and stars in **Weather** and choose **Preview midnight**. On the full **Sandstone Pillars** video, watch the rock pass in front of the moon. The full **Patagonian Peaks** flight supports the same sky effects.
+[Watch moonlight on the waves off Acadia](https://nikolaitennant.com/projects/living-landscapes/#moonlight). In the app choose **Acadia shoreline** or **Scottish loch**, turn on the moon and stars in **Weather** and choose **Preview midnight**. Low sunlight and moonlight reflect off water. The ripples in the recording shape the reflection. On photos the reflection moves with the simulated waves.
+
+Three other films support the sky controls. At **Neist Point lighthouse** watch the beacon stay on the tower while the sky moves with the distant cliffs. On the full **Sandstone Pillars** video, the nearer rocks pass in front of the moon. In **Patagonian Peaks**, the sky follows the mountain ridge. Cloud, lunar phase and screen shape affect how much you see.
 
 Choose **Compact** for smaller files, **Balanced** for up to 4K at 60 fps or **Highest** for up to 4K at 120 fps. A smaller file can still require the full download. **Downloads** shows each saved film and lets you set a storage limit.
 
@@ -36,7 +38,7 @@ Drop a logo onto the preview in **Appearance**. Keep its original colours or let
 
 Open **Edit loop…** on your own video, choose at least two seconds and click **Smart Loop**. You can also try **Smart Loop…** under a downloaded landscape when using the catalogue.
 
-The app looks for matching movement near the two ends. It can trim a little footage, align a small camera shift and blend the transition. The analysis runs on your Mac. If the ends already line up or the scene changes too much, it leaves the selection alone.
+Smart Loop checks motion in both directions on your Mac. When the camera drifts, it can realign the frames as they blend and try a shorter transition. If the ends already line up or the scene changes too much, it leaves the selection alone.
 
 Select **Preview loop**, then **Watch join** to check the transition again. **Set wallpaper** saves a silent personal copy on this Mac and pauses rotation on all displays. The original file stays intact. **Restore landscapes…** brings your schedule back.
 
