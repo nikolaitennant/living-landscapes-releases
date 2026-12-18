@@ -2,6 +2,11 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
+## [7.7.1](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.7.1) · 18 December 2026
+
+- New screen saver. Choose **Settings → General → Add screen saver…**, then pick Living Landscapes under **Wallpaper → Screen Saver…** in System Settings. Today's landscape keeps moving while your Mac is idle, and it plays the video when your desktop does.
+- The usage card keeps your default Claude sign-in, and Claude readings stay current.
+
 ## [7.7](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.7) · 18 December 2026
 
 - Still photos now move on their own. Water ripples to the shore, mist and clouds drift and grass bends in the wind, with the clock and the camera held still. 55 landscapes use it.
