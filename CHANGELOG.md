@@ -2,6 +2,14 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
+## [7.7](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.7) · 18 December 2026
+
+- Still photos now move on their own. Water ripples to the shore, mist and clouds drift and grass bends in the wind, with the clock and the camera held still. 55 landscapes use it.
+- Import your own photo and switch **Water**, **Mist**, **Clouds** and **Breeze** separately. Choose **Adjust areas…** to paint which parts move. Everything is worked out on your Mac.
+- Blue fog is no longer mistaken for water. Trees, fences and buildings inside mist stay still.
+- Photos and videos look sharper on a display larger than the picture, such as a 5K monitor. Videos are sharpened while the Mac is plugged in.
+- The download is about 70 MB larger.
+
 ## [7.6](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.6) · 17 December 2026
 
 - Click a landscape and save to see it today. Your usual schedule resumes tomorrow. You can also keep the view, rotate a collection or save just your other edits.

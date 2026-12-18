@@ -2,12 +2,13 @@
 
 Living Landscapes is free to use. You can [download the current release](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) without an account. The [changelog](CHANGELOG.md) lists what each version includes.
 
-## Available in 7.6
+## Available in 7.7
 
 [See the app in action](https://nikolaitennant.com/projects/living-landscapes/) or read the [release notes](CHANGELOG.md).
 
 | Area | What you can do |
 | --- | --- |
+| Living photos | Watch water, mist, clouds and grass move in 55 still landscapes. Import a photo, switch each effect separately and paint which parts move. |
 | Menu bar | Preview the scene inside Settings and check for a new version. |
 | Settings and desktops | Resize Settings while keeping the preview clock and widget in view. Switching Spaces refreshes the desktop picture without restarting the film. |
 | Open skies | Add the sun, moon and stars to photos with open sky and five videos. See low sunlight and moonlight on the water in Acadia shoreline, Scottish loch and Neist Point lighthouse. |
