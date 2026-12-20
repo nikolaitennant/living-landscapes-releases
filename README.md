@@ -1,12 +1,12 @@
-# Living Landscapes for Mac
+# Living Landscapes for Mac and Windows
 
 Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.7.1** follows the sun where you live, and its still photos now move: water ripples, mist drifts and grass bends in the wind. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
 
-**[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
+**[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · **[Download for Windows](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/LivingLandscapesSetup.exe)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
 
-**Free** · macOS 13 or later · Apple silicon and Intel · No account required
+**Free** · macOS 13 or later, Apple silicon and Intel · Windows 10 or 11, 64-bit · No account required
 
-This is the public download and documentation repository. The application source stays private. The [website](https://nikolaitennant.com/projects/living-landscapes/) links to the same Developer ID–signed, Apple-notarised Mac app.
+This is the public download and documentation repository. The application source stays private. The [website](https://nikolaitennant.com/projects/living-landscapes/) links to the same Developer ID–signed, Apple-notarised Mac app. The Windows installer runs the same renderer and landscapes. This guide describes the Mac app; [Windows](#windows) lists the differences.
 
 [![Early morning light on a ridge of sand in the Namib Desert](https://nikolaitennant.com/projects/living-landscapes/dunes/0500.webp)](https://nikolaitennant.com/projects/living-landscapes/)
 
@@ -80,11 +80,21 @@ With Living Landscapes active, use **⇧⌘N** for the next landscape, **⇧⌘P
 2. Open the ZIP, move **Living Landscapes** to Applications and launch it.
 3. Select the mountains in the menu bar and open **Settings**. Preview your changes and choose **Save changes**.
 
+### Windows
+
+1. Choose **Download for Windows** above, or select **LivingLandscapesSetup.exe** under **Assets** on the release page.
+2. Run it. It installs for your account only, needs no administrator rights and starts with Windows. The installer isn't code-signed yet, so Windows may show **Windows protected your PC**. Choose **More info**, then **Run anyway**.
+3. Click the mountains in the system tray to open **Settings**. If you can't see them, click **^** beside the clock.
+
+To remove it, open Windows **Settings → Apps → Installed apps** and uninstall **Living Landscapes**. Your normal wallpaper comes back.
+
 ## Updates
 
 Click the menu bar icon and choose **Check for Updates…** beside the installed version. If an update is ready, choose **Update now**. You decide when to install it.
 
 By default, Living Landscapes checks at launch, after your Mac wakes and every 30 minutes while running. Change this in **Settings → General → Updates**. Sparkle verifies the update feed and download.
+
+The Windows app checks the same signed feed from **Settings → General → Updates** and verifies each download the same way before installing it. 7.7.1 is the first Windows version, so its first update arrives with the next release.
 
 <details>
 <summary>Verify a download</summary>
@@ -97,7 +107,17 @@ shasum -a 256 -c SHA256SUMS
 
 The expected result is `Living-Landscapes.zip: OK`. If it fails, discard the download and get a fresh copy from the release page.
 
+On Windows, run `Get-FileHash LivingLandscapesSetup.exe` in PowerShell and compare the result with the **sha256** shown beside **LivingLandscapesSetup.exe** under **Assets** on the release page.
+
 </details>
+
+## Windows
+
+The Windows app shows the same landscapes, motion, weather and daylight, with Windows names: the system tray instead of the menu bar, Windows Settings and File Explorer.
+
+- **Screen saver:** choose **Settings → General → Add screen saver…**. It turns the Windows screen saver on with a 10-minute wait, which you can change in Screen Saver Settings.
+- **Your photos and videos, logos, sync and the usage card** work as on the Mac. Photo depth and areas are worked out on your PC.
+- It needs the Microsoft Edge WebView2 Runtime, which Windows 11 includes. On Windows 10, install it from Microsoft if the app asks.
 
 ## Privacy and support
 
@@ -109,7 +129,7 @@ To resume original conversations in the same tool, choose **Share history & memo
 
 Some scenes use footage downloaded from Apple. Image and software credits ship with the app.
 
-Read the [privacy policy](https://nikolaitennant.com/projects/living-landscapes/privacy/) for details of local storage and optional sync. For help, [contact Nikolai](https://nikolaitennant.com/contact/) with the macOS version, app version and steps to reproduce the problem. Keep account details, sign-in files, tokens and sensitive screenshots out of public issues.
+Read the [privacy policy](https://nikolaitennant.com/projects/living-landscapes/privacy/) for details of local storage and optional sync. For help, [contact Nikolai](https://nikolaitennant.com/contact/) with the macOS or Windows version, app version and steps to reproduce the problem. Keep account details, sign-in files, tokens and sensitive screenshots out of public issues.
 
 ## Licence and credits
 
