@@ -2,6 +2,12 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [Download for Windows](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/LivingLandscapesSetup.exe) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
+## [7.8](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.8) · 21 December 2026
+
+- Mac and Windows now get updates through one signed feed. Windows users on 7.7.1 can open **Settings → General → Updates** to install 7.8.
+- **Movement** beside the library search filters the current collection by water, mist, clouds or plants. It leaves the schedule unchanged.
+- The usage card clears the saved name, colour and readings for deleted account folders.
+
 ## [7.7.1](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.7.1) · 18 December 2026
 
 - New screen saver. Choose **Settings → General → Add screen saver…**, then pick Living Landscapes under **Wallpaper → Screen Saver…** in System Settings. Today's landscape keeps moving while your Mac is idle, and it plays the video when your desktop does.

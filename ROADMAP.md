@@ -2,13 +2,15 @@
 
 Living Landscapes is free to use. You can [download the current release](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) without an account. The [changelog](CHANGELOG.md) lists what each version includes.
 
-## Available in 7.7.1
+## Available in 7.8
 
 [See the app in action](https://nikolaitennant.com/projects/living-landscapes/) or read the [release notes](CHANGELOG.md).
 
 | Area | What you can do |
 | --- | --- |
-| Screen saver | Keep today's landscape moving while your Mac is idle. Add it under Settings → General. |
+| Mac and Windows | Check for updates in Settings → General → Updates. Each computer gets its own download from the same signed feed. |
+| Movement | Find water, mist, clouds or plants that move within the current collection. |
+| Screen saver | Keep today's landscape moving while your computer is idle. Add it under Settings → General. |
 | Living photos | Watch water, mist, clouds and grass move in 55 still landscapes. Import a photo, switch each effect separately and paint which parts move. |
 | Menu bar | Preview the scene inside Settings and check for a new version. |
 | Settings and desktops | Resize Settings while keeping the preview clock and widget in view. Switching Spaces refreshes the desktop picture without restarting the film. |
@@ -37,4 +39,4 @@ These are areas for testing. The [changelog](CHANGELOG.md) lists what ships with
 
 ## Give feedback
 
-[Contact Nikolai](https://nikolaitennant.com/contact/) with the version of macOS, your app version and what you expected to happen. Please leave private photographs, credentials and account details out of reports.
+[Contact Nikolai](https://nikolaitennant.com/contact/) with your macOS or Windows version, your app version and what you expected to happen. Please leave private photographs, credentials and account details out of reports.

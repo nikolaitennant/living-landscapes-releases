@@ -1,6 +1,6 @@
 # Living Landscapes for Mac and Windows
 
-Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.7.1** follows the sun where you live, and its still photos now move: water ripples, mist drifts and grass bends in the wind. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
+Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.8** follows the sun where you live. Use the new **Movement** filter to find rippling water, drifting mist, moving clouds or grass bending in the wind. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
 
 **[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · **[Download for Windows](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/LivingLandscapesSetup.exe)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
 
@@ -18,7 +18,7 @@ An **animated photo** starts with a single image. The app adds light, moving sha
 
 Click **Preview** in the menu bar panel. The preview opens inside Settings, with a clock you can drag through the day. For your own photo or video, Preview opens **Motion**.
 
-In **Landscapes**, search by name and place or turn on **Offline videos** to see recordings ready on your Mac. Click a landscape and choose **Save changes** to use it today. Your usual schedule resumes tomorrow.
+In **Landscapes**, search by name and place, choose **Movement** to narrow the current collection or turn on **Offline videos** to see recordings ready on your computer. Changing the filter leaves your schedule alone. Click a landscape and choose **Save changes** to use it today. Your usual schedule resumes tomorrow.
 
 - Choose **Keep this view** to use it until you pick another one.
 - Choose **Rotate collection** to start a new rotation.
@@ -83,7 +83,7 @@ With Living Landscapes active, use **⇧⌘N** for the next landscape, **⇧⌘P
 ### Windows
 
 1. Choose **Download for Windows** above, or select **LivingLandscapesSetup.exe** under **Assets** on the release page.
-2. Run it. It installs for your account only, needs no administrator rights and starts with Windows. The installer isn't code-signed yet, so Windows may show **Windows protected your PC**. Choose **More info**, then **Run anyway**.
+2. The installer has no Windows publisher signature. Check its SHA-256 value against the release before running it. Setup installs the app for your account and enables **Start with Windows**. It needs no administrator rights.
 3. Click the mountains in the system tray to open **Settings**. If you can't see them, click **^** beside the clock.
 
 To remove it, open Windows **Settings → Apps → Installed apps** and uninstall **Living Landscapes**. Your normal wallpaper comes back.
@@ -94,7 +94,7 @@ Click the menu bar icon and choose **Check for Updates…** beside the installed
 
 By default, Living Landscapes checks at launch, after your Mac wakes and every 30 minutes while running. Change this in **Settings → General → Updates**. Sparkle verifies the update feed and download.
 
-The Windows app checks the same signed feed from **Settings → General → Updates** and verifies each download the same way before installing it. 7.7.1 is the first Windows version, so its first update arrives with the next release.
+The Windows app checks the same signed feed from **Settings → General → Updates** and verifies each download the same way before installing it. If you have 7.7.1, choose **Check for Updates…** and then **Update now** to install 7.8.
 
 <details>
 <summary>Verify a download</summary>
@@ -102,10 +102,10 @@ The Windows app checks the same signed feed from **Settings → General → Upda
 Download **SHA256SUMS** from the same release as **Living-Landscapes.zip**. In Terminal, change to the folder with both files and run the following command.
 
 ```sh
-shasum -a 256 -c SHA256SUMS
+grep '  Living-Landscapes[.]zip$' SHA256SUMS | shasum -a 256 -c -
 ```
 
-The expected result is `Living-Landscapes.zip: OK`. If it fails, discard the download and get a fresh copy from the release page.
+The expected result is `Living-Landscapes.zip: OK`. If you see anything else, discard the download and get a fresh copy from the release page.
 
 On Windows, run `Get-FileHash LivingLandscapesSetup.exe` in PowerShell and compare the result with the **sha256** shown beside **LivingLandscapesSetup.exe** under **Assets** on the release page.
 
@@ -121,7 +121,7 @@ The Windows app shows the same landscapes, motion, weather and daylight, with Wi
 
 ## Privacy and support
 
-The wallpaper works independently of the optional account usage card. The card starts off. If you turn it on, it uses your local Claude Code and Codex sign-ins to request usage from the providers and caches readings on your Mac. It normally refreshes each account every five minutes. It needs Python 3, available with Apple’s Command Line Tools.
+The wallpaper works independently of the optional account usage card. The card starts off. If you turn it on, it uses your local Claude Code and Codex sign-ins to request usage from the providers and caches readings locally. It normally refreshes each account every five minutes. When you delete an account folder, the card clears its saved name, colour and readings. On Mac the card needs Python 3, available with Apple’s Command Line Tools.
 
 New accounts keep their conversations and memory separate by default. To continue one task, open **Account usage → Hand off a chat…** and review an export or excerpt before pasting it into a new chat. The clipboard and receiving chat can retain that text.
 
