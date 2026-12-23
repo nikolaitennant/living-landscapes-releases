@@ -1,6 +1,6 @@
 # Living Landscapes for Mac and Windows
 
-Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.8** follows the sun where you live. Use the new **Movement** filter to find rippling water, drifting mist, moving clouds or grass bending in the wind. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
+Watch the light move across a mountain ridge, a breaking wave or your own photograph. **Living Landscapes 7.9** follows the sun where you live. Use the **Movement** filter to find rippling water, drifting mist, moving clouds or grass bending in the wind. [Try it in your browser](https://nikolaitennant.com/projects/living-landscapes/).
 
 **[Download for Mac](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip)** · **[Download for Windows](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/LivingLandscapesSetup.exe)** · [Latest release and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest) · [Support](https://nikolaitennant.com/contact/)
 
@@ -56,11 +56,7 @@ Select **Preview loop**, then **Watch join** to check the transition again. **Se
 
 You can keep your setup on your Mac. To save a copy online, sign in with Google in **Settings → General** and choose **My library → Turn on sync**. You can include personal photos and custom logos separately. On another Mac, use the same account and preview your setup before applying it. [Try a sample transfer](https://nikolaitennant.com/projects/living-landscapes/#sync).
 
-Google sign-in requests identity and email only. The app uses Firebase for your private library. Sync starts off. Your videos, chat history and usage accounts stay out of the library. Managed accounts with team artwork get it through the same download.
-
-## Optional usage widget
-
-If you use Claude Code or Codex, [compare widget styles](https://nikolaitennant.com/projects/living-landscapes/#usage) with sample accounts. In **Settings → Usage widget**, reorder the accounts, see when allowances reset or hide the widget for a presentation.
+Google sign-in requests identity and email only. The app uses Firebase for your private library. Sync starts off and excludes videos and location. Managed accounts with team artwork get it through the same download.
 
 [Release history](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Free-use licence](LICENSE)
 
@@ -72,7 +68,7 @@ Matching displays use the same video clock. Open **Settings → Displays → Liv
 
 If Mission Control shows last night’s picture, visit each desktop and give it a few seconds to refresh. If a desktop still looks wrong, open **Settings → Displays → Repair wallpaper** there. Your settings stay in place.
 
-With Living Landscapes active, use **⇧⌘N** for the next landscape, **⇧⌘P** to pause or resume, **⇧⌘U** to hide or show account usage and **⌘,** for Settings.
+With Living Landscapes active, use **⇧⌘N** for the next landscape, **⇧⌘P** to pause or resume and **⌘,** for Settings.
 
 ## Install
 
@@ -94,7 +90,7 @@ Click the menu bar icon and choose **Check for Updates…** beside the installed
 
 By default, Living Landscapes checks at launch, after your Mac wakes and every 30 minutes while running. Change this in **Settings → General → Updates**. Sparkle verifies the update feed and download.
 
-The Windows app checks the same signed feed from **Settings → General → Updates** and verifies each download the same way before installing it. If you have 7.7.1, choose **Check for Updates…** and then **Update now** to install 7.8.
+The Windows app checks the same signed feed from **Settings → General → Updates** and verifies each download the same way before installing it. To upgrade from 7.7.1 or 7.8, choose **Check for Updates…** and then **Update now**.
 
 <details>
 <summary>Verify a download</summary>
@@ -116,16 +112,10 @@ On Windows, run `Get-FileHash LivingLandscapesSetup.exe` in PowerShell and compa
 The Windows app shows the same landscapes, motion, weather and daylight, with Windows names: the system tray instead of the menu bar, Windows Settings and File Explorer.
 
 - **Screen saver:** choose **Settings → General → Add screen saver…**. It turns the Windows screen saver on with a 10-minute wait, which you can change in Screen Saver Settings.
-- **Your photos and videos, logos, sync and the usage card** work as on the Mac. Photo depth and areas are worked out on your PC.
+- **Your photos and videos, logos and sync** work as on the Mac. Photo depth and areas are worked out on your PC.
 - It needs the Microsoft Edge WebView2 Runtime, which Windows 11 includes. On Windows 10, install it from Microsoft if the app asks.
 
 ## Privacy and support
-
-The wallpaper works independently of the optional account usage card. The card starts off. If you turn it on, it uses your local Claude Code and Codex sign-ins to request usage from the providers and caches readings locally. It normally refreshes each account every five minutes. When you delete an account folder, the card clears its saved name, colour and readings. On Mac the card needs Python 3, available with Apple’s Command Line Tools.
-
-New accounts keep their conversations and memory separate by default. To continue one task, open **Account usage → Hand off a chat…** and review an export or excerpt before pasting it into a new chat. The clipboard and receiving chat can retain that text.
-
-To resume original conversations in the same tool, choose **Share history & memory** when adding a trusted account. Both accounts can read and change past and future conversations on that Mac. Codex also shares local data such as jobs and logs. Each account keeps its own sign-in.
 
 Some scenes use footage downloaded from Apple. Image and software credits ship with the app.
 

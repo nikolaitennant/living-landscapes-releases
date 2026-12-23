@@ -2,6 +2,11 @@
 
 [Download the current Mac app](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/Living-Landscapes.zip) · [Download for Windows](https://github.com/nikolaitennant/living-landscapes-releases/releases/latest/download/LivingLandscapesSetup.exe) · [All releases and checksums](https://github.com/nikolaitennant/living-landscapes-releases/releases)
 
+## [7.9](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.9) · 23 December 2026
+
+- Living Landscapes no longer includes the account usage card, provider checks or chat handoff on Mac or Windows. Your wallpaper settings stay in place. If you used the card, [Quota](https://nikolaitennant.com/projects/quota/) can copy your display preferences.
+- Fixed thin lines that could appear around the transparent edges of logos.
+
 ## [7.8](https://github.com/nikolaitennant/living-landscapes-releases/releases/tag/v7.8) · 21 December 2026
 
 - Mac and Windows now get updates through one signed feed. Windows users on 7.7.1 can open **Settings → General → Updates** to install 7.8.
